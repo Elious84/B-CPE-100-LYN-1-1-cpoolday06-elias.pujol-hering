@@ -1,0 +1,3 @@
+./a.out:1: MAJOR:C-O1
+./my_strstr.c:1: MINOR:C-G1
+./my_strstr.c:31: INFO:C-A3

@@ -4,7 +4,6 @@
 ** File description:
 ** my_revstr.c
 */
-#include <stdio.h>
 int my_strlen(char const *str)
 {
     int a = 0;
