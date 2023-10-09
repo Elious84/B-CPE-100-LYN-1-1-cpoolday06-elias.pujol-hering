@@ -5,7 +5,7 @@
 ** my_revstr.c
 */
 #include <stdio.h>
-int my_strlen2(char const *str)
+int my_strlen(char const *str)
 {
     int a = 0;
 
@@ -22,7 +22,7 @@ char *my_revstr(char *str)
     int fin;
 
     debut = 0;
-    fin = my_strlen2(str) - 1;
+    fin = my_strlen(str) - 1;
     while (debut < fin) {
         lettre = str[debut];
         str[debut] = str[fin];
