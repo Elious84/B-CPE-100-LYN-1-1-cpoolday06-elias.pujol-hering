@@ -4,7 +4,7 @@
 ** File description:
 ** my_revstr.c
 */
-int my_strlen(char const *str)
+int my_strlen_my_revstr(char const *str)
 {
     int a = 0;
 
@@ -21,7 +21,7 @@ char *my_revstr(char *str)
     int fin;
 
     debut = 0;
-    fin = my_strlen(str) - 1;
+    fin = my_strlen_my_revstr(str) - 1;
     while (debut < fin) {
         lettre = str[debut];
         str[debut] = str[fin];
