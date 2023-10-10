@@ -4,7 +4,7 @@
 ** File description:
 ** my_strlowcase.c
 */
-char *my_strupcase(char *str)
+char *my_strlowcase(char *str)
 {
     int i = 0;
 
