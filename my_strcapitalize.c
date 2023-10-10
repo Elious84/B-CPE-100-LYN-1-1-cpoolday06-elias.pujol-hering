@@ -1,3 +1,10 @@
+/*
+** EPITECH PROJECT, 2023
+** B-CPE-100-LYN-1-1-cpoolday06-elias.pujol-hering
+** File description:
+** my_strcmp.c
+*/
+
 int my_strcapitalizeif(char *str, int i)
 {
     if (str[i] <= 'z' && str[i] >= 'a') {
