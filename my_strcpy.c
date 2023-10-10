@@ -22,11 +22,12 @@ char *my_strcpy( char *dest , char const *src)
     int fin;
 
     debut = 0;
-    fin = my_strlen_strcpy(src) - 1;
+    fin = my_strlen_strcpy(src);
     while (debut < fin) {
         dest[lettre] = src[lettre];
         lettre = lettre + 1;
         debut = debut + 1;
     }
+    dest[lettre] = '\0';
     return dest;
 }
