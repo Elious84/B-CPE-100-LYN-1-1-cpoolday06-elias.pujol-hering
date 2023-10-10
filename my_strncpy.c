@@ -13,7 +13,7 @@ char *my_strncpy(char *dest, char *src, int n)
         dest[lettre] = src[lettre];
         lettre = lettre + 1;
     }
-    if (lettre == n) {
+    if (lettre < n) {
         dest[lettre] = '\0';
     }
     return dest;
