@@ -26,7 +26,7 @@ int	my_strncmp(char *s1, char *s2, int n)
 
     if (n > 0)  {
         while (s1[i] != '\0' && s2[j] != '\0' && n <= taille) {
-            my_strncmp_cond(*s1, *s2, n);
+            my_strncmp_cond(s1, s2, n);
         i = i + 1;
         j = j + 1;
         taille++;
